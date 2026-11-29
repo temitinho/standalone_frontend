@@ -644,7 +644,16 @@ const paintingsData = [
         "Detalhes_Locais": [
             "img/detalhes/226B_detail1.jpg",
             "img/detalhes/226B_detail2.jpg"
-        ]
+        ],
+        "Textos_Curatoriais": {
+            "Nota_Autor": "Caminho na floresta com a luz iluminando as árvores floridas e coloridas. Retrata uma floresta com tonalidades vibrantes.",
+            "Opcao_1_Poetica": "Por uma trilha silenciosa na floresta, a luz do sol atravessa a copa e desperta o colorido intenso das árvores floridas. Na obra 226B (Acrílica sobre tela, 80cm × 100cm), tonalidades vibrantes de rosa, dourado, laranja e verde-esmeralda se entrelaçam sobre o caminho iluminado, celebrando a vitalidade e a poesia da natureza.",
+            "Opcao_2_Direta": "Olá! Compartilho com você a obra original 226B (Acrílica sobre tela, 80cm × 100cm). A pintura retrata um caminho na floresta banhado pela luz que ilumina as árvores floridas e coloridas, trabalhando tonalidades vibrantes e pinceladas expressivas que trazem frescor, profundidade e vida para o ambiente.",
+            "Opcao_3_Stories": "Luz solar iluminando árvores floridas e tonalidades vibrantes em um caminho na floresta na obra original 226B (Acrílica sobre tela, 80cm × 100cm). Confira em tela cheia: https://artemio.netlify.app/quadro.html?id=226B",
+            "Option_1_EN": "Along a tranquil forest path, warm sunlight filters through the canopy to ignite the vivid blossoms of flowering trees. In original work 226B (Acrylic on canvas, 80cm × 100cm), vibrant hues of rose, amber-gold, orange, and emerald green intertwine across the sunlit trail in a luminous celebration of nature.",
+            "Option_2_EN": "Hello! I would love to share with you my original painting 226B (Acrylic on canvas, 80cm × 100cm). It depicts a sunlit forest pathway surrounded by colorful flowering trees, painted in vibrant, expressive tones that bring natural warmth and depth to any interior.",
+            "Option_3_EN": "Sunlit forest trail and flowering trees in vibrant hues — explore original acrylic painting 226B (80cm × 100cm): https://artemio.netlify.app/quadro.html?id=226B"
+        }
     },
     {
         "Categoria": "C",
