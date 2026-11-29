@@ -634,6 +634,19 @@
         }
     },
     {
+        "Categoria": "B",
+        "ID_Quadro": "226B",
+        "Tamanho": "80cm X 100cm",
+        "Material": "acrílica s/ tela",
+        "Preço": "R$ 2.000,00",
+        "URL": "https://sites.google.com/view/artemiospaintings/trabalhos/226b",
+        "Imagen_Local": "img/226B.jpg",
+        "Detalhes_Locais": [
+            "img/detalhes/226B_detail1.jpg",
+            "img/detalhes/226B_detail2.jpg"
+        ]
+    },
+    {
         "Categoria": "C",
         "ID_Quadro": "310C",
         "Tamanho": "100cm X 100cm cada tela",
