@@ -713,27 +713,33 @@
         "ID_Quadro": "403D",
         "Tamanho": "50cm X 60cm",
         "Material": "acrílica s/ painel eucatex",
-        "Preço": "R$ 500,00",
+        "Preço": "R$ 400,00",
         "URL": "https://sites.google.com/view/artemio-d/trabalhos/403d",
-        "Imagen_Local": "img/403D.jpg"
+        "Imagen_Local": "img/403D.jpg",
+        "Preco_Cor": "#d4af37",
+        "Preco_Tamanho": ""
     },
     {
         "Categoria": "D",
         "ID_Quadro": "404D",
         "Tamanho": "50cm X 60cm",
         "Material": "acrílica s/ painel eucatex",
-        "Preço": "R$ 500,00",
+        "Preço": "R$ 400,00",
         "URL": "https://sites.google.com/view/artemio-d/trabalhos/404d",
-        "Imagen_Local": "img/404D.jpg"
+        "Imagen_Local": "img/404D.jpg",
+        "Preco_Cor": "#d4af37",
+        "Preco_Tamanho": ""
     },
     {
         "Categoria": "D",
         "ID_Quadro": "405D",
         "Tamanho": "50cm X 60cm",
         "Material": "acrílica s/ painel eucatex",
-        "Preço": "R$ 500,00",
+        "Preço": "R$ 300,00",
         "URL": "https://sites.google.com/view/artemio-d/trabalhos/405d",
-        "Imagen_Local": "img/405D.jpg"
+        "Imagen_Local": "img/405D.jpg",
+        "Preco_Cor": "#d4af37",
+        "Preco_Tamanho": ""
     },
     {
         "Categoria": "D",
@@ -857,9 +863,11 @@
         "ID_Quadro": "419D",
         "Tamanho": "50cm X 60cm",
         "Material": "acrílica s/ painel eucatex",
-        "Preço": "R$ 500,00",
+        "Preço": "R$ 400,00",
         "URL": "https://sites.google.com/view/artemio-d/trabalhos/419d",
-        "Imagen_Local": "img/419D.jpg"
+        "Imagen_Local": "img/419D.jpg",
+        "Preco_Cor": "#d4af37",
+        "Preco_Tamanho": ""
     },
     {
         "Categoria": "D",
@@ -884,17 +892,21 @@
         "ID_Quadro": "422D",
         "Tamanho": "60cm X 60cm",
         "Material": "acrílica s/ painel eucatex",
-        "Preço": "R$ 500,00",
+        "Preço": "R$ 400,00",
         "URL": "https://sites.google.com/view/artemio-d/trabalhos/422d",
-        "Imagen_Local": "img/422D.jpg"
+        "Imagen_Local": "img/422D.jpg",
+        "Preco_Cor": "#d4af37",
+        "Preco_Tamanho": ""
     },
     {
         "Categoria": "D",
         "ID_Quadro": "423D",
         "Tamanho": "60cm X 60cm",
         "Material": "acrílica s/ painel eucatex",
-        "Preço": "R$ 500,00",
+        "Preço": "R$ 400,00",
         "URL": "https://sites.google.com/view/artemio-d/trabalhos/423d",
-        "Imagen_Local": "img/423D.jpg"
+        "Imagen_Local": "img/423D.jpg",
+        "Preco_Cor": "#d4af37",
+        "Preco_Tamanho": ""
     }
 ]
