@@ -179,9 +179,23 @@ const paintingsData = [
         "ID_Quadro": "117A",
         "Tamanho": "80cm X 100cm",
         "Material": "acrílica s/ tela",
-        "Preço": "R$3.000,00",
+        "Preço": "R$ 4.500,00",
         "URL": "https://sites.google.com/view/artemios-paintings/trabalhos/117a",
-        "Imagen_Local": "img/117A.jpg"
+        "Imagen_Local": "img/117A.jpg",
+        "Detalhes_Locais": [
+            "img/detalhes/117A_detail1.jpg",
+            "img/detalhes/117A_detail2.jpg",
+            "img/detalhes/117A_detail3.jpg"
+        ],
+        "Textos_Curatoriais": {
+            "Nota_Autor": "Paisagem de uma praia com banhistas, figuras caminhando na praia, uma montanha e uma luz solar banhando o oceano.",
+            "Opcao_1_Poetica": "Sob o azul radiante do céu e a presença monumental da montanha ao fundo, a luz solar banha o oceano em tons de turquesa e espuma branca. Na obra 117A (Acrílica sobre tela, 80cm × 100cm), banhistas e figuras que caminham pela areia molhada celebram a leveza, o calor e a energia luminosa de um dia perfeito à beira-mar.",
+            "Opcao_2_Direta": "Olá! Compartilho com você a obra original 117A (Acrílica sobre tela, 80cm × 100cm). A pintura retrata uma paisagem ensolarada de praia com banhistas, figuras caminhando na beira d'água, uma montanha imponente ao fundo e a luz solar banhando o oceano com pinceladas vibrantes e cheias de vida.",
+            "Opcao_3_Stories": "Sol banhando o oceano, montanha imponente ao fundo e a leveza dos banhistas caminhando pela praia na obra original 117A (Acrílica sobre tela, 80cm × 100cm). Confira em tela cheia: https://artemio.netlify.app/quadro.html?id=117A",
+            "Option_1_EN": "Beneath a radiant blue sky and the majestic silhouette of a coastal mountain, warm sunlight bathes the ocean in vivid turquoise and foaming waves. In original work 117A (Acrylic on canvas, 80cm × 100cm), bathers and figures strolling along the sunlit shore capture the effortless joy and luminous vitality of a summer day by the sea.",
+            "Option_2_EN": "Hello! I would love to share with you my original painting 117A (Acrylic on canvas, 80cm × 100cm). It depicts a vibrant coastal beach scene with bathers, figures walking along the shore, a towering mountain backdrop, and bright sunlight bathing the ocean.",
+            "Option_3_EN": "Sunlit ocean waves, a dramatic coastal mountain, and figures strolling along the beach — explore original acrylic painting 117A (80cm × 100cm): https://artemio.netlify.app/quadro.html?id=117A"
+        }
     },
     {
         "Categoria": "B",
